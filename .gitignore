@@ -1,0 +1,30 @@
+# 编译产物
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.axf
+*.crf
+*.dep
+*.lnp
+*.htm
+*.sct
+*.iex
+*.map
+
+# 调试配置(每人本地生成)
+*.launch
+*.cfg.bak
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
